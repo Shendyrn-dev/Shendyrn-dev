@@ -9,6 +9,6 @@
 
 <b>My GitHub Stats</b>
 
-<a href="http://www.github.com/Shendyrn-dev"><img src="https://github-readme-stats.vercel.app/api?username=Shendyrn-dev&show_icons=true&hide=&count_private=true&title_color=14b8a6&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Shendyrn-dev's GitHub stats" /></a>
+<a href="http://www.github.com/Shendyrn-dev"><img src="https://github-readme-stats.vercel.app/api?username=Shendyrn-dev&show_icons=true&hide=&count_private=true&title_color=6366f1&text_color=ffffff&icon_color=a855f7&bg_color=27272a&hide_border=true&show_icons=true" alt="Shendyrn-dev's GitHub stats" /></a>
 
-<a href="http://www.github.com/Shendyrn-dev"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Shendyrn-dev&stroke=ffffff&background=1c1917&ring=14b8a6&fire=14b8a6&currStreakNum=ffffff&currStreakLabel=14b8a6&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<a href="http://www.github.com/Shendyrn-dev"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Shendyrn-dev&stroke=ffffff&background=27272a&ring=6366f1&fire=6366f1&currStreakNum=ffffff&currStreakLabel=6366f1&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
