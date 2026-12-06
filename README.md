@@ -2,16 +2,10 @@
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=Shendyrn-dev">
-    <img src="https://komarev.com/ghpvc/?username=Shendyrn-dev&label=Profile%20views&color=00FFFF&style=flat-square" alt="Shendyrn-dev's profile views" />
   </a>
 </p>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Shendyrn-dev&theme=github_dark&radius=10" alt="Shendyrn-dev's Activity Graph" />
-</p>
 
 
 ## 🛠️ Languages & Tools
