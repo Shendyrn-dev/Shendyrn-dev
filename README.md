@@ -10,35 +10,20 @@
 
 ## 🛠️ Languages & Tools
 
-### Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,php" height="60" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,react,vue" height="65" />
 </p>
 
-### Frontend Development
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,vite" height="60" alt="Frontend Technologies" />
+  <img src="https://skillicons.dev/icons?i=nextjs,tailwind,nodejs,express,laravel" height="65" />
 </p>
 
-### Backend Development
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel" height="60" alt="Backend Technologies" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,gcp,git,postman,vite" height="65" />
 </p>
 
-### Database
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" height="60" alt="Databases" />
-</p>
-
-### Tools & Cloud
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,gcp,git,github,postman" height="60" alt="Tools and Cloud" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space Shooter Contribution Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space Shooter Contribution Graph" />
 </p>
 
 <p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
