@@ -1,6 +1,14 @@
 
 
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30px" width="30px"> I'm Senwrld</h1>
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30px" width="30px" alt="Cat typing" />
+</h1>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&height=60&lines=Hey%2C+I%27m+Senwrld;Backend+Engineer;Python+%7C+Node.js+%7C+PostgreSQL" alt="Typing SVG" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=Shendyrn-dev">
