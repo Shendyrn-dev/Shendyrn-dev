@@ -1,167 +1,70 @@
-<!-- ================= HEADER ================= -->
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30px" width="30px"> I'm Shendyrn-dev</h1>
 
-<div align="center">
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=Shendyrn-dev">
+    <img src="https://komarev.com/ghpvc/?username=Shendyrn-dev&label=Profile%20views&color=00FFFF&style=flat-square" alt="Shendyrn-dev's profile views" />
+  </a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=200&section=header&text=SHENDY%20RN&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Informatics%20Student%20%7C%20Backend%20Developer&descSize=17&descAlignY=58" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;I'm+Shendy+Rahma+Nandita;Aspiring+Backend+Developer;Learning+%7C+Building+%7C+Improving" />
-
-<br/>
-
-<a href="https://github.com/shendyrn-dev">
-<img src="https://img.shields.io/badge/GitHub-shendyrn--dev-181717?style=for-the-badge&logo=github" />
-</a>
-
-</div>
-
----
-
-<!-- ================= ABOUT ME ================= -->
-
-## 👨‍💻 About Me
-
-```javascript
-const shendy = {
-    name: "Shendy Rahma Nandita",
-    username: "shendyrn-dev",
-    education: "Informatics Engineering",
-    university: "Universitas Kristen Satya Wacana",
-
-    interests: [
-        "Web Development",
-        "Backend Development",
-        "Software Engineering"
-    ],
-
-    currentlyLearning: [
-        "Laravel",
-        "TypeScript",
-        "Python",
-        "Backend Architecture"
-    ],
-
-    goal: "Become a Professional Software Developer",
-    motto: "Learn, Build, Improve."
-};
-```
-
-- 🎓 Informatics Engineering Student at UKSW.
-- 💻 Interested in Web Development and Backend Engineering.
-- 🌱 Currently learning Laravel, TypeScript, and Python.
-- 🔭 Building projects to improve my development skills.
-- 🚀 Exploring new technologies and software engineering.
-- 🤝 Open to collaboration and learning opportunities.
-
----
-
-<!-- ================= TECH STACK ================= -->
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 🛠️ Languages & Tools
 
-<div align="center">
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" />
 
-**Programming Languages**
+</p>
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,php&theme=dark" height="80" />
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />
 
-<br/><br/>
+</p>
 
-**Frontend Development**
+<h3 align="center">Backend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="40" />
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vue,nextjs,tailwind,vite&theme=dark" height="80" />
+</p>
 
-<br/><br/>
+<h3 align="center">Database</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />
 
-**Backend Development**
+</p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel&theme=dark" height="80" />
+<h3 align="center">DevOps & Cloud</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />
 
-<br/><br/>
+</p>
 
-**Database**
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="40" />
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" height="80" />
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+</p>
 
-**Tools & Technologies**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux&theme=dark" height="80" />
-
-</div>
-
----
-
-<!-- ================= GITHUB STATS ================= -->
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shendyrn-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shendyrn-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=shendyrn-dev&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-<!-- ================= TROPHIES ================= -->
-
-## 🏆 GitHub Achievements
+<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
 
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=shendyrn-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4" width="100%" />
-
+  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
 </div>
 
----
-
-<!-- ================= CONTRIBUTION ================= -->
-
-## 🚀 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" width="100%" alt="Space Shooter Contribution Graph" />
-
-</div>
-
----
-
-<!-- ================= CONNECT ================= -->
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/shendyrn-dev">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
-<br/>
-
-<!-- ================= FOOTER ================= -->
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=shendyrn-dev&label=PROFILE%20VIEWS&color=238636&style=for-the-badge" />
-
-<br/><br/>
-
-**"Learn, Build, Improve. Repeat."**
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,50:161B22,100:0D1117&height=120&section=footer" />
-
-</div>
